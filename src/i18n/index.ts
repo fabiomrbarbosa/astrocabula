@@ -135,7 +135,7 @@ export const ui = {
 			"Saturday",
 		],
 		footer:
-			"Data adapted from © 2019 Helena Avelar & Luís Ribeiro, Academia de Estudos Astrológicos.",
+			"Data adapted from © 2019 Helena Avelar & Luís Ribeiro, Academy of Traditional Astrology.",
 		builtBy: "Built by",
 	},
 	pt: {
@@ -263,7 +263,7 @@ export const ui = {
 		],
 		footer:
 			"Dados adaptados de  © 2019 Helena Avelar e Luís Ribeiro, Academia de Estudos Astrológicos.",
-		builtBy: "Por",
+		builtBy: "Desenvolvido por",
 	},
 } as const;
 
